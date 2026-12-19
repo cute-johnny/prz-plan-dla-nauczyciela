@@ -1,0 +1,15 @@
+# Do obrazu trafia tylko to, czego potrzebuje serwer.
+.git
+.github
+.cache
+.vercel
+.env*
+node_modules
+design
+docs
+tests
+tools
+*.md
+!content/*.md
+Dockerfile
+.dockerignore

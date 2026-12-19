@@ -1,0 +1,9 @@
+__pycache__/
+*.tmp
+.playwright-mcp/
+node_modules/
+.vercel/
+.env*
+.taste-skill/
+.cache/
+!.env.example

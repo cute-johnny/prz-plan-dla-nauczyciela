@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><title>Wersja 1.0.0 – Plan PRZ</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/public-sans-latin-wght-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/public-sans-latin-ext-wght-normal.woff2">
+<link rel="stylesheet" href="/css/app.css">
+<script src="/js/theme-init.js"></script>
+<script defer src="/js/theme.js"></script>
+</head><body>
+<header class="bar">
+  <a class="brand" href="/"><svg class="brand-mark" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><rect x="1" y="1" width="16" height="16" rx="2.5" stroke="currentColor" stroke-width="1.4"/><line x1="6.5" y1="1.5" x2="6.5" y2="16.5" stroke="currentColor" stroke-width="1.2" opacity=".45"/><line x1="1.5" y1="6.5" x2="16.5" y2="6.5" stroke="currentColor" stroke-width="1.2" opacity=".45"/><rect x="8.5" y="8.5" width="6" height="6" rx="1" fill="var(--hue)"/></svg>Plan PRZ<span data-semester></span></a>
+  <nav class="nav" aria-label="Strony"><a href="/">Plan zajęć</a><a href="/pielegniarstwo">Pielęgniarstwo UR</a><a href="/raport">Raporty</a><a href="/docs">Dokumentacja</a></nav>
+  <details class="menu"><summary>Menu</summary><nav class="nav" aria-label="Strony"><a href="/">Plan zajęć</a><a href="/pielegniarstwo">Pielęgniarstwo UR</a><a href="/raport">Raporty</a><a href="/docs">Dokumentacja</a></nav></details>
+</header>
+<main class="canvas">
+  <div class="head">
+    <div>
+      <h1>Wersja aplikacji</h1>
+      <p>Aktualne wydanie: <b class="num">v1.0.0</b> · 14.12.2026</p>
+    </div>
+  </div>
+  <section class="stack">
+    <article class="card ver-card">
+      <div class="ver-head">
+        <h2>v1.0.0 <span class="pill now">aktualna</span></h2>
+        <time class="muted num" datetime="2026-12-14">2026-12-14</time>
+      </div>
+      <ul class="ver-list">
+        <li>Plan zajęć PRZ oparty o indeks z USOS (tygodnie A/B, grupy ćwiczeniowe i podgrupy laboratoryjne) z automatycznym odświeżaniem w bazie Redis.</li>
+        <li>Zakładka <b>Pielęgniarstwo UR</b> z planami I i II stopnia (stacjonarne i niestacjonarne).</li>
+        <li>Tryb przenoszenia zajęć, wykrywanie okienek, mapa konfliktów oraz zapisywanie i udostępnianie raportów.</li>
+        <li>7 motywów graficznych (kierunki WMiFS + tryby INSANE) z opcjonalnymi teksturami i dźwiękami UI.</li>
+        <li>Optymalizacja ładowania: pojedyncze zapytanie startowe <code>/api/bootstrap</code>, lokalny cache (stale-while-revalidate), leniwe ładowanie modułów i dodatkowych motywów, preload czcionek i kompaktowy JSON.</li>
+      </ul>
+    </article>
+  </section>
+</main>
+</body></html>

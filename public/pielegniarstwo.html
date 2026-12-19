@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><title>Pielęgniarstwo UR – plan zajęć</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/public-sans-latin-wght-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/public-sans-latin-ext-wght-normal.woff2">
+<link rel="stylesheet" href="/css/app.css">
+<script src="/js/theme-init.js"></script>
+<script defer src="/js/theme.js"></script>
+<link rel="modulepreload" href="/js/pages/ur/main.js">
+<link rel="modulepreload" href="/js/pages/ur/logic.js">
+<link rel="modulepreload" href="/js/pages/plan/motion.js">
+<link rel="modulepreload" href="/js/lib/dom.js">
+</head><body>
+<header class="bar">
+  <a class="brand" href="/"><svg class="brand-mark" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><rect x="1" y="1" width="16" height="16" rx="2.5" stroke="currentColor" stroke-width="1.4"/><line x1="6.5" y1="1.5" x2="6.5" y2="16.5" stroke="currentColor" stroke-width="1.2" opacity=".45"/><line x1="1.5" y1="6.5" x2="16.5" y2="6.5" stroke="currentColor" stroke-width="1.2" opacity=".45"/><rect x="8.5" y="8.5" width="6" height="6" rx="1" fill="var(--hue)"/></svg>Plan PRZ<span data-semester></span></a>
+  <nav class="nav" aria-label="Strony"><a href="/">Plan zajęć</a><a href="/pielegniarstwo" aria-current="page">Pielęgniarstwo UR</a><a href="/raport">Raporty</a><a href="/docs">Dokumentacja</a></nav>
+  <details class="menu"><summary>Menu</summary><nav class="nav" aria-label="Strony"><a href="/">Plan zajęć</a><a href="/pielegniarstwo" aria-current="page">Pielęgniarstwo UR</a><a href="/raport">Raporty</a><a href="/docs">Dokumentacja</a></nav></details>
+</header>
+<main class="canvas">
+  <div class="head">
+    <div class="head-id"><h1 id="title">Pielęgniarstwo UR</h1></div>
+    <div class="tools">
+      <div class="pick ur-pick"><label class="fld">Plan<select id="plan"></select></label><label class="fld">Grupa<select id="group"></select></label></div>
+      <div class="ur-weeknav" role="group" aria-label="Wybór tygodnia">
+        <button type="button" class="btn" id="prev" aria-label="Poprzedni tydzień">‹</button>
+        <select id="week" aria-label="Tydzień"></select>
+        <button type="button" class="btn" id="next" aria-label="Następny tydzień">›</button>
+      </div>
+    </div>
+    <div class="subbar">
+      <p id="sub">Wczytuję plan…</p>
+      <div class="trust-bar" id="srcbar" hidden></div>
+    </div>
+  </div>
+  <div class="legend-row">
+    <div class="legend top" id="legend" aria-label="Legenda"></div>
+  </div>
+  <div class="weeks" id="main"></div>
+</main>
+<div id="det-scrim" class="det-scrim" hidden aria-hidden="true"></div>
+<div id="det" role="dialog" aria-modal="true" aria-labelledby="dt" hidden><button type="button" class="x" id="dx" aria-label="Zamknij">×</button><div id="dc"></div></div>
+<script type="module" src="/js/pages/ur/main.js"></script></body></html>

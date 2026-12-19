@@ -1,0 +1,475 @@
+/* Motywy dodatkowe (mat-eko, inz-med, cs, minecraft, web2007, realistic) — ładowane tylko gdy aktywne. */
+/* ============================================================================
+   MOTYW 2: mat-eko — Matematyka w ekonomii
+   Papier łososiowy „Financial Times” (#fff1e5) + klasyczna księga główna (Ledger):
+   szeryfowe nagłówki redakcyjne, zero zaokrągleń, pionowe rubryki bilansowe,
+   podwójne podkreślenie podsumowań (3px double).
+   ============================================================================ */
+[data-theme=mat-eko]{
+  --ground:#fff1e5;--surface:#fff9f3;--raised:#f6e4d4;--active:#ecd5c0;
+  --border:#cdb39c;--rule:#e8d5c3;--control:#a88d76;
+  --text:#1c1613;--muted:#5e4f44;
+  --primary:#1c1613;--primary-ink:#fff9f3;--primary-hover:#362b25;
+  --hue:#990f3d;--hue-tint:#f9dde5;--hue-ink:#7d0b31;--hue-on:#ffffff;
+  --now:#990f3d;
+  --kw:#e3ecf5;--kw-b:#164678;
+  --kc:#f9e0e7;--kc-b:#990f3d;
+  --kl:#faefd2;--kl-b:#9a6700;
+  --ko:#efe4d8;--ko-b:#6b5b4e;
+  --k-ink:#1c1613;
+  --gap-bg:#fcf0e4;--gap-border:#997f69;--gap-ink:#544439;
+  --pill-positive-bg:#d3efe6;--pill-positive-ink:#095446;
+  --pill-negative-bg:#fad8e0;--pill-negative-ink:#8f0d36;
+  --pill-warning-bg:#faecc8;--pill-warning-ink:#854d06;--notice-border:#cfa04c;
+  --pill-neutral-bg:#f0dfd0;--pill-neutral-ink:#362b24;
+  --better-bg:#d3efe6;--better-ink:#095446;--same-bg:#f2e2d2;--same-ink:#362b24;
+  --worse1:#faecc8;--worse2:#f5dc9d;--worse3:#efc86e;--worse-ink:#854d06;--warn-line:#b57609;
+  --card-shadow:none;
+  --overlay-shadow:0 12px 30px rgba(36,22,10,.16);
+  --tab-rail:var(--raised);--tab-rail-border:var(--border);--tab-active-bg:var(--surface);--tab-active-border:var(--hue);--tab-active-ink:var(--hue-ink);--tab-active-shadow:none;
+  --radius-card:0px;--radius-control:0px;
+  --serif:Georgia,"Iowan Old Style","Times New Roman",serif;
+  --bg-tex:url(/textures/mat-eko-ground.svg);--bg-tex-size:96px 48px;
+  --gap-tex:none;--card-accent:none;
+  color-scheme:light;
+}
+[data-theme=mat-eko] .bar{background:#fff6ed;border-top:3px solid var(--text);border-bottom:3px double var(--border)}
+[data-theme=mat-eko] .brand{font-family:var(--serif);font-size:16px;letter-spacing:-.01em}
+[data-theme=mat-eko] .head h1,[data-theme=mat-eko] .gpick-heading,[data-theme=mat-eko] .gpick-name,[data-theme=mat-eko] .doc h1,[data-theme=mat-eko] .doc h2,[data-theme=mat-eko] .rtop h2{font-family:var(--serif);font-weight:700;letter-spacing:-.015em}
+[data-theme=mat-eko] .card{border:1px solid var(--border)}
+[data-theme=mat-eko] .card.cur{border-top:3px solid var(--hue)}
+[data-theme=mat-eko] .card-h{padding-bottom:10px;border-bottom:3px double var(--border)}
+[data-theme=mat-eko] .card-h h2{font-family:var(--serif);font-size:18px;font-weight:700}
+[data-theme=mat-eko] .dh{font-family:var(--serif);font-style:italic;font-size:13.5px;color:var(--text);border-bottom:2px solid var(--text)}
+[data-theme=mat-eko] .dh.today{color:var(--hue-ink);border-bottom-color:var(--hue)}
+[data-theme=mat-eko] .times{border-right:1px solid var(--border);padding-right:5px;margin-right:2px}
+[data-theme=mat-eko] .col{border-right:1px solid color-mix(in srgb,var(--border) 48%,transparent);padding-right:2px}
+[data-theme=mat-eko] .col:last-child{border-right:0;padding-right:0}
+[data-theme=mat-eko] .ev{border-radius:0;box-shadow:none}
+[data-theme=mat-eko] .ev b{font-family:var(--serif);font-weight:700}
+[data-theme=mat-eko] .ev:hover{transform:none;box-shadow:3px 3px 0 rgba(28,22,19,.14)}
+[data-theme=mat-eko] .gap,[data-theme=mat-eko] .agenda .gaprow{background-image:none;border:1px dashed var(--gap-border);border-radius:0}
+[data-theme=mat-eko] .gap>span:first-child::before{content:"§ ";font-family:var(--serif);opacity:.7}
+[data-theme=mat-eko] .subbar p{border-bottom:1px solid var(--rule);padding-bottom:2px}
+[data-theme=mat-eko] .pill,[data-theme=mat-eko] .ev .kl,[data-theme=mat-eko] .ev .only,[data-theme=mat-eko] .legend .only,[data-theme=mat-eko] .src-link{border-radius:0}
+[data-theme=mat-eko] .nowline{left:0;right:-5px;border-top:1.5px solid var(--hue)}
+[data-theme=mat-eko] .nowguide{display:block;position:absolute;left:0;right:-5px;border-top:1px dotted var(--hue);opacity:.45;z-index:-1;pointer-events:none}
+[data-theme=mat-eko] .nowtag{display:block;position:absolute;right:5px;z-index:2;transform:translateY(-50%);padding:0 4px;background:var(--hue);color:#fff;font:700 10.5px/15px var(--font)}
+[data-theme=mat-eko] .times div.under-now{visibility:hidden}
+
+/* ============================================================================
+   MOTYW 3: inz-med — Inżynieria w medycynie
+   Kardiomonitor / stacja obrazowania DICOM: ciemny antracyt medyczny,
+   milimetrowa siatka EKG, kanały fizjologiczne (EKG zieleń, SpO2 cyjan, ABP bursztyn),
+   izolinia na okienku i załamek QRS na linii „teraz”.
+   ============================================================================ */
+[data-theme=inz-med]{
+  --ground:#070d10;--surface:#0c151a;--raised:#122027;--active:#182b34;
+  --border:#1d333d;--rule:#13232b;--control:#2d4d5c;
+  --text:#e4f3f0;--muted:#7fa2ad;
+  --primary:#00e676;--primary-ink:#04140c;--primary-hover:#33eb91;
+  --hue:#00e676;--hue-tint:#09291b;--hue-ink:#4df09d;--hue-on:#04140c;
+  --now:#00e676;
+  --kw:#0a2230;--kw-b:#29b6f6;
+  --kc:#09261a;--kc-b:#00e676;
+  --kl:#281e08;--kl-b:#ffb300;
+  --ko:#152026;--ko-b:#90a4ae;
+  --k-ink:#e9f7f4;
+  --gap-bg:rgba(0,230,118,.025);--gap-border:#2c5261;--gap-ink:#8ab2be;
+  --pill-positive-bg:#082b1c;--pill-positive-ink:#3ef096;
+  --pill-negative-bg:#301117;--pill-negative-ink:#ff647c;
+  --pill-warning-bg:#2e2108;--pill-warning-ink:#ffc038;--notice-border:#664b14;
+  --pill-neutral-bg:#14232b;--pill-neutral-ink:#cce2e8;
+  --better-bg:#082b1c;--better-ink:#3ef096;--same-bg:#14232b;--same-ink:#cce2e8;
+  --worse1:#2b1f08;--worse2:#3b2b0b;--worse3:#4d380e;--worse-ink:#ffc038;--warn-line:#ffb300;
+  --card-shadow:inset 0 1px 0 rgba(41,182,246,.08),0 12px 28px rgba(0,0,0,.38);
+  --overlay-shadow:0 18px 44px rgba(0,0,0,.65);
+  --tab-rail:var(--ground);--tab-rail-border:var(--border);--tab-active-bg:var(--hue-tint);--tab-active-border:var(--hue);--tab-active-ink:var(--hue-ink);--tab-active-shadow:none;
+  --radius-card:6px;--radius-control:4px;
+  --bg-tex:url(/textures/inz-med-ground.svg);--bg-tex-size:100px 100px;
+  --gap-tex:none;--card-accent:url(/textures/inz-med-qrs.svg);--card-accent-size:84px 24px;
+  color-scheme:dark;
+}
+@keyframes ecgBeat{
+  0%,100%{transform:scale(1);opacity:.85}
+  12%{transform:scale(1.38);opacity:1;box-shadow:0 0 10px #00e676}
+  22%{transform:scale(.95);opacity:.9}
+  32%{transform:scale(1.22);opacity:1;box-shadow:0 0 6px #00e676}
+  46%{transform:scale(1);opacity:.85}
+}
+[data-theme=inz-med] .bar{background:rgba(10,19,24,.92);backdrop-filter:blur(8px);border-bottom:1px solid #1f3a46}
+[data-theme=inz-med] .live-dot{animation:ecgBeat 1.05s ease-in-out infinite}
+[data-theme=inz-med] .card.cur{border-top:2px solid var(--hue);background-image:var(--card-accent);background-repeat:no-repeat;background-position:right 16px top 16px;background-size:var(--card-accent-size)}
+[data-theme=inz-med] .card-h{padding-bottom:10px;border-bottom:1px solid var(--border)}
+[data-theme=inz-med] .card-h h2,[data-theme=inz-med] .dh,[data-theme=inz-med] .times div,[data-theme=inz-med] .ev .tm,[data-theme=inz-med] .live-pill{font-family:var(--mono)}
+[data-theme=inz-med] .dh{font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+[data-theme=inz-med] .ev{border:1px solid color-mix(in srgb,var(--kb) 36%,transparent);border-left:3px solid var(--kb)}
+[data-theme=inz-med] .ev:hover{box-shadow:0 0 0 1px var(--kb),0 6px 18px rgba(0,0,0,.45)}
+[data-theme=inz-med] .ev .kl{font-family:var(--mono);background:color-mix(in srgb,var(--kb) 18%,transparent);color:var(--kb)}
+/* Okienko jako płaska izolinia EKG (pauza rytmu) z widełkami kalibracyjnymi */
+[data-theme=inz-med] .gap{
+  background:
+    linear-gradient(var(--gap-border),var(--gap-border)) 0 50%/100% 1px no-repeat,
+    linear-gradient(var(--gap-border),var(--gap-border)) 0 50%/2px 14px no-repeat,
+    linear-gradient(var(--gap-border),var(--gap-border)) 100% 50%/2px 14px no-repeat;
+  border:0;
+}
+[data-theme=inz-med] .gap>span{padding:1px 8px;border:1px solid var(--border);border-radius:3px;background:var(--surface);font:600 11px/1.3 var(--mono)}
+[data-theme=inz-med] .gap:hover,[data-theme=inz-med] .gap:focus-visible{background:linear-gradient(var(--hue),var(--hue)) 0 50%/100% 1.5px no-repeat,color-mix(in srgb,var(--hue) 9%,transparent);box-shadow:inset 0 0 0 1px var(--hue)}
+[data-theme=inz-med] .nowline{left:0;right:-5px;border-top:2px solid var(--now);box-shadow:0 0 8px rgba(0,230,118,.5)}
+[data-theme=inz-med] .nowline::after{content:"";position:absolute;right:6px;top:-15px;width:56px;height:16px;background:url(/textures/inz-med-qrs.svg) right center/contain no-repeat}
+[data-theme=inz-med] .nowguide{display:block;position:absolute;left:0;right:-5px;border-top:1px dashed rgba(0,230,118,.35);z-index:-1;pointer-events:none}
+[data-theme=inz-med] .nowtag{display:block;position:absolute;right:4px;z-index:2;transform:translateY(-50%);padding:0 4px;border-radius:2px;background:var(--now);color:#04140c;font:700 10.5px/15px var(--mono)}
+[data-theme=inz-med] .times div.under-now{visibility:hidden}
+
+/* ============================================================================
+   MOTYW 4 (INSANE): cs — Counter-Strike (VGUI 1.6 + Buy Menu + Tactical HUD)
+   Oliwkowo-polowe panele GoldSrc (#384031), fazowane ramki 3D (jasna góra/lewo,
+   ciemny dół/prawo), bursztynowy fosfor HUD (#ffb000), frakcje CT / T / Kevlar,
+   dioda uzbrojonego C4 na trwających zajęciach i celownik na okienku.
+   ============================================================================ */
+[data-theme=cs]{
+  --ground:#1d2219;--surface:#384031;--raised:#444e3c;--active:#4f5a46;
+  --border:#23291e;--rule:#2d3427;--control:#68755c;
+  --text:#eef2e6;--muted:#b5bfa8;
+  --primary:#ffb000;--primary-ink:#1a1c16;--primary-hover:#ffc233;
+  --hue:#ffb000;--hue-tint:#2c3325;--hue-ink:#ffbe2e;--hue-on:#1a1c16;
+  --now:#ff3322;
+  --kw:#253546;--kw-b:#79abe0;
+  --kc:#2d3d24;--kc-b:#9ec34b;
+  --kl:#453220;--kl-b:#e69d4c;
+  --ko:#2c3228;--ko-b:#9aa690;
+  --k-ink:#f3f6ed;
+  --gap-bg:#293023;--gap-border:#707d62;--gap-ink:#d0dac2;
+  --pill-positive-bg:#22381e;--pill-positive-ink:#98e65c;
+  --pill-negative-bg:#421b1b;--pill-negative-ink:#ff7369;
+  --pill-warning-bg:#3d3014;--pill-warning-ink:#ffc233;--notice-border:#80621d;
+  --pill-neutral-bg:#2b3225;--pill-neutral-ink:#dfe6d5;
+  --better-bg:#22381e;--better-ink:#98e65c;--same-bg:#2e3628;--same-ink:#dfe6d5;
+  --worse1:#3d3014;--worse2:#4f3d18;--worse3:#614b1c;--worse-ink:#ffc233;--warn-line:#ffb000;
+  --vgui-bevel:inset 1px 1px 0 #6c7860,inset -1px -1px 0 #181c14;
+  --vgui-sunken:inset 1px 1px 0 #181c14,inset -1px -1px 0 #6c7860;
+  --card-shadow:var(--vgui-bevel),0 10px 24px rgba(0,0,0,.42);
+  --overlay-shadow:var(--vgui-bevel),0 18px 40px rgba(0,0,0,.68);
+  --tab-rail:#262c21;--tab-rail-border:#181c14;--tab-active-bg:#444e3c;--tab-active-border:#ffb000;--tab-active-ink:#ffb000;--tab-active-shadow:none;
+  --radius-card:0px;--radius-control:0px;
+  --font:Tahoma,"Segoe UI",Verdana,sans-serif;
+  --bg-tex:url(/textures/cs-ground.svg);--bg-tex-size:96px 96px;
+  --gap-tex:url(/textures/cs-gap.svg);--gap-tex-size:16px 16px;
+  color-scheme:dark;
+}
+@keyframes c4Blink{0%,45%{opacity:1;box-shadow:0 0 10px #ff2a1a}50%,100%{opacity:.18;box-shadow:none}}
+[data-theme=cs] .bar{background:#2c3327;border-bottom:0;box-shadow:inset 0 -1px 0 #161a12,0 1px 0 #5b6650}
+[data-theme=cs] .brand{color:#ffb000;text-transform:uppercase;letter-spacing:.05em;font-family:var(--mono)}
+[data-theme=cs] .nav a{text-transform:uppercase;font-size:12px;letter-spacing:.04em}
+[data-theme=cs] .nav a[aria-current=page]{color:#ffb000}
+[data-theme=cs] .theme-ribbon{display:block;background:#181c14;border-bottom:1px solid #4e5944;padding:4px var(--inset);font:700 11.5px/1.4 var(--mono);color:#ffb000;letter-spacing:.05em}
+[data-theme=cs] .tr-cs{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+[data-theme=cs] .tr-cs .tr-tag{padding:1px 6px;background:#384031;box-shadow:var(--vgui-bevel)}
+[data-theme=cs] .tr-cs .tr-sep{opacity:.45}
+[data-theme=cs] .tr-cs .tr-cash{color:#98e65c;font-weight:800}
+[data-theme=cs] .tr-cs .tr-teams{margin-left:auto;font-weight:600;font-size:11px}
+[data-theme=cs] .tr-cs .ct{font-style:normal;color:#79abe0}
+[data-theme=cs] .tr-cs .tt{font-style:normal;color:#e69d4c}
+[data-theme=cs] .tr-cs .he{font-style:normal;color:#9ec34b}
+[data-theme=cs] .head h1,[data-theme=cs] .gpick-heading,[data-theme=cs] .gpick-name,[data-theme=cs] .card-h h2{color:#ffb000;text-transform:uppercase;letter-spacing:.03em}
+[data-theme=cs] .card,[data-theme=cs] .btn,[data-theme=cs] .tpick-btn,[data-theme=cs] .sfx-btn,[data-theme=cs] .trust-bar,[data-theme=cs] .live-pill,[data-theme=cs] #det,[data-theme=cs] .gpop,[data-theme=cs] .tpick-pop,[data-theme=cs] .cand-chip,[data-theme=cs] .pill-btn{border:0;box-shadow:var(--vgui-bevel)}
+[data-theme=cs] .btn:active:not(:disabled){box-shadow:var(--vgui-sunken);transform:translate(1px,1px)}
+[data-theme=cs] select,[data-theme=cs] input[type=text],[data-theme=cs] .gpop input[type=search],[data-theme=cs] .dside input{background:#252b20;border:0;box-shadow:var(--vgui-sunken);color:#ffb000}
+[data-theme=cs] .card.cur{box-shadow:inset 0 2px 0 #ffb000,var(--vgui-bevel),0 10px 24px rgba(0,0,0,.42)}
+[data-theme=cs] .dh{text-transform:uppercase;font:700 11.5px/24px var(--mono);letter-spacing:.05em;color:#ffb000;border-bottom:1px solid #58634d}
+[data-theme=cs] .times div{font-family:var(--mono);color:#c6d0b9}
+[data-theme=cs] .col{background:#293023;box-shadow:var(--vgui-sunken)}
+[data-theme=cs] .col.today{background:#303829}
+[data-theme=cs] .ev{border:0;border-left:3px solid var(--kb);box-shadow:inset 1px 1px 0 rgba(255,255,255,.14),inset -1px -1px 0 rgba(0,0,0,.48);cursor:crosshair}
+[data-theme=cs] .ev:hover{transform:none;outline:1px solid #ffb000;outline-offset:-1px;filter:brightness(1.09)}
+[data-theme=cs] .ev .tm{font-family:var(--mono);color:#ffb000}
+[data-theme=cs] .ev.now-ev{outline:1px solid #ff3322}
+[data-theme=cs] .ev.now-ev::after{content:"C4";position:absolute;right:5px;top:5px;padding:0 4px;background:#ff2a1a;color:#fff;font:800 9.5px/14px var(--mono);animation:c4Blink .85s steps(2,end) infinite}
+[data-theme=cs] .gap{box-shadow:var(--vgui-sunken);cursor:crosshair;font-family:var(--mono);text-transform:uppercase;font-size:11px;letter-spacing:.03em}
+[data-theme=cs] .gap>span:first-child::before{content:"[FREEZE] "}
+[data-theme=cs] .nowline{left:0;right:0;border-top:2px solid #ff3322;box-shadow:0 0 6px rgba(255,51,34,.6)}
+[data-theme=cs] .nowtag{display:block;position:absolute;right:4px;z-index:2;transform:translateY(-50%);padding:0 4px;background:#252b20;color:#ffb000;box-shadow:var(--vgui-bevel);font:700 10px/15px var(--mono)}
+[data-theme=cs] .times div.under-now{visibility:hidden}
+
+/* ============================================================================
+   MOTYW 5 (INSANE): minecraft — Minecraft GUI (Ekwipunek + Sloty + Tooltip)
+   Tło z przyciemnionej pikselowej ziemi (mc-dirt.svg), panele z kamiennego GUI
+   (#c6c6c6 z 3D pikselowym obrysem), wklęsłe sloty ekwipunku (#8b8b8b),
+   ciemno-fioletowy tooltip (#100010 + #5000ff) dla szczegółów i pasek XP.
+   ============================================================================ */
+[data-theme=minecraft]{
+  --ground:#231810;--surface:#c6c6c6;--raised:#b3b3b3;--active:#a0a0a0;
+  --border:#555555;--rule:#727272;--control:#373737;
+  --text:#242424;--muted:#484848;
+  --primary:#588235;--primary-ink:#ffffff;--primary-hover:#6aa13e;
+  --hue:#276b16;--hue-tint:#a9cfa0;--hue-ink:#16470b;--hue-on:#ffffff;
+  --now:#dd1c1c;
+  --kw:#1f2e59;--kw-b:#55aaff;
+  --kc:#4d1919;--kc-b:#ff5555;
+  --kl:#4c360d;--kl-b:#ffaa00;
+  --ko:#30343a;--ko-b:#c8cdd4;
+  --k-ink:#f8f8f8;
+  --gap-bg:#8b8b8b;--gap-border:#373737;--gap-ink:#242424;
+  --pill-positive-bg:#203b19;--pill-positive-ink:#55ff55;
+  --pill-negative-bg:#3d1212;--pill-negative-ink:#ff5555;
+  --pill-warning-bg:#3d2d09;--pill-warning-ink:#ffaa00;--notice-border:#373737;
+  --pill-neutral-bg:#8b8b8b;--pill-neutral-ink:#ffffff;
+  --better-bg:#24471b;--better-ink:#55ff55;--same-bg:#585858;--same-ink:#ffffff;
+  --worse1:#4a350d;--worse2:#5e420f;--worse3:#735012;--worse-ink:#ffaa00;--warn-line:#ffaa00;
+  --mc-panel:inset 3px 3px 0 #ffffff,inset -3px -3px 0 #555555,0 0 0 2px #000000;
+  --mc-slot:inset 2px 2px 0 #373737,inset -2px -2px 0 #ffffff;
+  --mc-btn:inset 2px 2px 0 #d9d9d9,inset -2px -2px 0 #4f4f4f,0 0 0 2px #000000;
+  --mc-tooltip:inset 0 0 0 2px #5000ff,0 0 0 2px #100010,0 12px 28px rgba(0,0,0,.65);
+  --card-shadow:var(--mc-panel),0 10px 0 rgba(0,0,0,.38);
+  --overlay-shadow:var(--mc-tooltip);
+  --tab-rail:#8b8b8b;--tab-rail-border:#373737;--tab-active-bg:#7385c4;--tab-active-border:#000;--tab-active-ink:#ffffa0;--tab-active-shadow:none;
+  --radius-card:0px;--radius-control:0px;
+  --font:ui-monospace,"Cascadia Mono","Consolas","Courier New",monospace;
+  --bg-tex:url(/textures/mc-dirt.svg);--bg-tex-size:64px 64px;
+  --gap-tex:none;--card-accent:none;
+  color-scheme:light;
+}
+@keyframes glintScroll{from{background-position:0 0}to{background-position:64px 64px}}
+[data-theme=minecraft] body{image-rendering:pixelated}
+[data-theme=minecraft] .bar{background:#c6c6c6;border-bottom:0;box-shadow:inset 0 2px 0 #ffffff,inset 0 -3px 0 #555555,0 2px 0 #000000}
+[data-theme=minecraft] .brand{font-weight:800;letter-spacing:.02em;color:#242424;text-shadow:1px 1px 0 #e8e8e8}
+[data-theme=minecraft] .nav a{align-self:center;height:30px;padding:0 10px;color:#242424;font-weight:700}
+[data-theme=minecraft] .nav a:hover{background:#8b8b8b;color:#ffffa0;text-shadow:1px 1px 0 #222}
+[data-theme=minecraft] .nav a[aria-current=page]{background:#7385c4;color:#ffffa0;text-shadow:1px 1px 0 #1f2438;box-shadow:var(--mc-btn)}
+[data-theme=minecraft] .nav a[aria-current=page]::after{display:none}
+/* Pasek serc, poziomu i paska XP */
+[data-theme=minecraft] .theme-ribbon{display:block;background:rgba(16,11,8,.78);border-bottom:2px solid #000;padding:7px var(--inset)}
+[data-theme=minecraft] .tr-mc{display:grid;grid-template-columns:auto minmax(140px,360px) auto;align-items:center;justify-content:center;gap:14px}
+[data-theme=minecraft] .mc-stat{display:inline-flex;gap:3px}
+[data-theme=minecraft] .mc-hearts i{width:9px;height:9px;background:#e02222;box-shadow:inset 1px 1px 0 #ff8a8a,0 0 0 1.5px #000}
+[data-theme=minecraft] .mc-armor i{width:9px;height:9px;background:#b8c2cf;box-shadow:inset 1px 1px 0 #ffffff,0 0 0 1.5px #000}
+[data-theme=minecraft] .mc-xp{position:relative;display:flex;flex-direction:column;align-items:center;gap:1px}
+[data-theme=minecraft] .mc-lvl{font:800 12px/1 var(--font);color:#7cff3b;text-shadow:1px 0 0 #000,-1px 0 0 #000,0 1px 0 #000,0 -1px 0 #000}
+[data-theme=minecraft] .mc-xp-track{width:100%;height:7px;background:#1f3314;border:1.5px solid #000;box-shadow:inset 0 1px 0 #0e1709}
+[data-theme=minecraft] .mc-xp-fill{width:72%;height:100%;background:repeating-linear-gradient(90deg,#69f02b 0 14px,#4ab518 14px 16px)}
+/* Nagłówek na ciemnym tle ziemi dostaje białe pikselowe litery z czarnym cieniem */
+[data-theme=minecraft] .head h1,[data-theme=minecraft] .gpick-heading,[data-theme=minecraft] .gpick-name{color:#ffffff;text-shadow:2px 2px 0 #141414}
+[data-theme=minecraft] .gpick-meta,[data-theme=minecraft] .subbar p,[data-theme=minecraft] .legend,[data-theme=minecraft] .hint-whisper{color:#e6e6e6;text-shadow:1px 1px 0 #000}
+[data-theme=minecraft] .head p b{color:#55ff55}
+[data-theme=minecraft] .gpick-btn:hover,[data-theme=minecraft] .gpick-btn[aria-expanded=true]{background:rgba(0,0,0,.45);border-color:#000}
+[data-theme=minecraft] .seg{border-bottom:0;gap:6px}
+[data-theme=minecraft] .seg button{height:30px;padding:0 10px;background:#999999;color:#ffffff;text-shadow:1px 1px 0 #2b2b2b;box-shadow:var(--mc-btn)}
+[data-theme=minecraft] .seg button:hover,[data-theme=minecraft] .seg button.on{background:#7385c4;color:#ffffa0}
+[data-theme=minecraft] .seg button.on::after{display:none}
+/* Przyciski jak w menu głównym Minecrafta */
+[data-theme=minecraft] .btn,[data-theme=minecraft] .tpick-btn,[data-theme=minecraft] .sfx-btn,[data-theme=minecraft] .pill-btn{border:0;background:#999999;color:#ffffff;text-shadow:1px 1px 0 #2b2b2b;box-shadow:var(--mc-btn);font-weight:700}
+[data-theme=minecraft] .btn:hover,[data-theme=minecraft] .tpick-btn:hover,[data-theme=minecraft] .tpick-btn[aria-expanded=true],[data-theme=minecraft] .sfx-btn:hover,[data-theme=minecraft] .pill-btn:hover{background:#7385c4;color:#ffffa0}
+[data-theme=minecraft] .btn.pri{background:#4f8a2b;color:#ffffa0}
+[data-theme=minecraft] .btn.pri:hover{background:#61a636}
+/* Karty tygodni jako szare okna ekwipunku #c6c6c6 */
+[data-theme=minecraft] .card{border:0;background:#c6c6c6;color:#242424;box-shadow:var(--card-shadow)}
+[data-theme=minecraft] .card.cur{border-top:0}
+[data-theme=minecraft] .card-h h2{color:#373737;font-weight:800}
+[data-theme=minecraft] .dh{color:#373737;border-bottom:2px solid #555555;font-weight:800}
+[data-theme=minecraft] .dh.today{color:#16470b;border-bottom-color:#276b16}
+[data-theme=minecraft] .times div{color:#373737;font-weight:700}
+[data-theme=minecraft] .col{background:#8b8b8b;box-shadow:var(--mc-slot)}
+[data-theme=minecraft] .col.today{background:#97a38f;border-radius:0}
+[data-theme=minecraft] .col i{border-top:2px solid #787878}
+/* Kafelki jako przedmioty w slotach + Enchantment Glint na aktywnych zajęciach */
+[data-theme=minecraft] .ev,[data-theme=minecraft] .agenda .row{border:0;box-shadow:inset 2px 2px 0 rgba(255,255,255,.35),inset -2px -2px 0 rgba(0,0,0,.55),0 0 0 2px #141414;text-shadow:1px 1px 0 rgba(0,0,0,.75)}
+[data-theme=minecraft] .ev:hover{transform:none;box-shadow:inset 0 0 0 2px #ffff55,0 0 0 2px #000}
+[data-theme=minecraft] .ev.now-ev{background-image:url(/textures/mc-glint.svg);background-size:64px 64px;animation:glintScroll 2.8s linear infinite;outline:2px solid #55ff55}
+[data-theme=minecraft] .ev .only,[data-theme=minecraft] .legend .only{background:#100010;color:#ffff55;border:1px solid #5000ff}
+/* Okienko jako pusty wklęsły slot rzemieślniczy */
+[data-theme=minecraft] .gap,[data-theme=minecraft] .agenda .gaprow{background-color:#787878;background-image:none;box-shadow:var(--mc-slot);color:#f0f0f0;text-shadow:1px 1px 0 #222}
+[data-theme=minecraft] .gap:hover,[data-theme=minecraft] .gap:focus-visible{background-color:#8f9cd1;color:#ffffa0;box-shadow:inset 0 0 0 2px #ffffff}
+/* Okno szczegółów i popovery jako kultowy fioletowo-czarny Minecraft Item Tooltip! */
+[data-theme=minecraft] #det,[data-theme=minecraft] .gpop,[data-theme=minecraft] .tpick-pop{background:#100010;color:#e0e0e0;border:2px solid #080008;box-shadow:var(--mc-tooltip)}
+[data-theme=minecraft] #det h3,[data-theme=minecraft] .tpick-hd{color:#ffff55;text-shadow:1px 1px 0 #3f3f15}
+[data-theme=minecraft] #det dt,[data-theme=minecraft] .det-src,[data-theme=minecraft] .tpick-opt-txt small,[data-theme=minecraft] .tpick-foot,[data-theme=minecraft] .gpop .fld,[data-theme=minecraft] .gpop-list small{color:#aaaaaa}
+[data-theme=minecraft] #det .x,[data-theme=minecraft] .tpick-opt,[data-theme=minecraft] .gpop-list button{color:#ffffff}
+[data-theme=minecraft] .tpick-opt:hover,[data-theme=minecraft] .tpick-opt.on,[data-theme=minecraft] .gpop-list button:hover,[data-theme=minecraft] .gpop-list button.on{background:#260859;border-color:#5000ff}
+[data-theme=minecraft] .tpick-opt.on .tpick-opt-txt b,[data-theme=minecraft] .gpop-list button.on{color:#55ffff}
+[data-theme=minecraft] .nowline{left:0;right:0;border-top:3px solid #dd1c1c;box-shadow:0 1px 0 #000}
+[data-theme=minecraft] .nowguide{display:block;position:absolute;left:0;right:-5px;border-top:2px dashed rgba(221,28,28,.5);z-index:-1;pointer-events:none}
+[data-theme=minecraft] .nowtag{display:block;position:absolute;right:4px;z-index:2;transform:translateY(-50%);padding:0 4px;background:#100010;border:1px solid #5000ff;color:#ff5555;font:700 10px/14px var(--font)}
+[data-theme=minecraft] .times div.under-now{visibility:hidden}
+
+/* ============================================================================
+   MOTYW 6 (INSANE): web2007 — 2007 ahh page
+   Polski portal studencki z 2007 r. (XP Royale / Web 2.0 Aqua Gloss / Gadu-Gadu /
+   phpBB by Przemo): czcionka Tahoma, szklane wypukłe belki z załamaniem 50/50,
+   słoneczko GG przy statusie „teraz”, pasek ogłoszeń admina i buttony 88x31 + licznik.
+   ============================================================================ */
+[data-theme=web2007]{
+  --ground:#cbd9ea;--surface:#ffffff;--raised:#e8f1fb;--active:#d4e5f9;
+  --border:#7da2ce;--rule:#d5e2f2;--control:#5b87bd;
+  --text:#0c1e38;--muted:#425b7d;
+  --primary:#eb7a00;--primary-ink:#ffffff;--primary-hover:#ff8c0f;
+  --hue:#1967c9;--hue-tint:#dcebff;--hue-ink:#0c4999;--hue-on:#ffffff;
+  --now:#eb6b00;
+  --kw:#d8ecff;--kw-b:#1a6ed1;
+  --kc:#ffe2ef;--kc-b:#d12e7b;
+  --kl:#fff3c4;--kl-b:#d97a00;
+  --ko:#e4edf7;--ko-b:#5c7899;
+  --k-ink:#0c1e38;
+  --gap-bg:#f2f7fd;--gap-border:#7ca1cc;--gap-ink:#2f4f78;
+  --pill-positive-bg:#d1f7c4;--pill-positive-ink:#146308;
+  --pill-negative-bg:#ffd9d9;--pill-negative-ink:#b30e0e;
+  --pill-warning-bg:#fff1b8;--pill-warning-ink:#8f4b00;--notice-border:#e0a800;
+  --pill-neutral-bg:#e3eefb;--pill-neutral-ink:#1c3d66;
+  --better-bg:#d1f7c4;--better-ink:#146308;--same-bg:#e6f0fc;--same-ink:#1c3d66;
+  --worse1:#fff3bd;--worse2:#ffe484;--worse3:#ffd24c;--worse-ink:#8f4b00;--warn-line:#e08600;
+  --aqua-blue:linear-gradient(180deg,#63afff 0%,#287ce0 49%,#115ec2 50%,#3489eb 100%);
+  --aqua-orange:linear-gradient(180deg,#ffd06b 0%,#f7941d 49%,#df7400 50%,#ffa333 100%);
+  --aqua-silver:linear-gradient(180deg,#ffffff 0%,#edf4fc 49%,#dce8f7 50%,#f5f9ff 100%);
+  --card-shadow:0 2px 6px rgba(13,46,92,.16);
+  --overlay-shadow:0 10px 26px rgba(13,46,92,.32);
+  --tab-rail:#dce9f8;--tab-rail-border:#7da2ce;--tab-active-bg:#ffffff;--tab-active-border:#1967c9;--tab-active-ink:#0c4999;--tab-active-shadow:none;
+  --radius-card:6px;--radius-control:4px;
+  --font:Tahoma,Verdana,"Trebuchet MS",sans-serif;
+  --bg-tex:url(/textures/web2007-ground.svg);--bg-tex-size:8px 8px;
+  --gap-tex:none;--card-accent:none;
+  color-scheme:light;
+}
+@keyframes w07Marquee{0%{transform:translateX(0)}100%{transform:translateX(-45%)}}
+[data-theme=web2007] .bar{background:var(--aqua-blue);border-bottom:2px solid #0a3f8a;box-shadow:inset 0 1px 0 rgba(255,255,255,.65),0 2px 5px rgba(12,38,77,.22);color:#fff}
+[data-theme=web2007] .brand{color:#ffffff;text-shadow:0 1px 2px rgba(0,25,64,.75);font-family:"Trebuchet MS",Tahoma,sans-serif;font-size:16px}
+[data-theme=web2007] .brand-mark{color:#ffd400}
+[data-theme=web2007] .brand span{color:#d9ecff}
+[data-theme=web2007] .nav{align-items:center;gap:6px}
+[data-theme=web2007] .nav a{height:30px;padding:0 12px;border-radius:4px;color:#eaf4ff;font-weight:700;font-size:12px;text-shadow:0 1px 1px rgba(0,25,64,.65)}
+[data-theme=web2007] .nav a:hover{background:rgba(255,255,255,.18);color:#fff}
+[data-theme=web2007] .nav a[aria-current=page]{background:var(--aqua-orange);color:#fff;border:1px solid #9e4d00;box-shadow:inset 0 1px 0 rgba(255,255,255,.65)}
+[data-theme=web2007] .nav a[aria-current=page]::after{display:none}
+[data-theme=web2007] .tpick-btn,[data-theme=web2007] .sfx-btn,[data-theme=web2007] .btn,[data-theme=web2007] .menu summary{background:var(--aqua-silver);border:1px solid #0d4b9e;box-shadow:inset 0 1px 0 #fff;color:#0c2d59;font-weight:700;font-size:12px}
+[data-theme=web2007] .tpick-pop,[data-theme=web2007] .menu .nav{color:var(--text)}
+[data-theme=web2007] .menu .nav a{color:#0c2d59;text-shadow:none}
+[data-theme=web2007] .menu .nav a[aria-current=page]{color:#ffffff}
+[data-theme=web2007] .btn.pri{background:var(--aqua-orange);border-color:#ad5700;color:#fff;text-shadow:0 1px 1px rgba(92,42,0,.65)}
+/* Pasek ogłoszeń portalu rocznika */
+[data-theme=web2007] .theme-ribbon{display:block;background:linear-gradient(180deg,#fffef2,#fff3bf);border-bottom:1px solid #d4a72c;padding:4px var(--inset);font-size:11.5px;color:#593b00;overflow:hidden}
+[data-theme=web2007] .tr-w07{display:flex;align-items:center;gap:10px}
+[data-theme=web2007] .w07-badge{flex:none;padding:1px 6px;border-radius:3px;background:var(--aqua-orange);border:1px solid #b35900;color:#fff;font-weight:700;font-size:10.5px}
+[data-theme=web2007] .w07-marquee{overflow:hidden;white-space:nowrap;flex:1}
+[data-theme=web2007] .w07-marquee span{display:inline-block;padding-left:8px;animation:w07Marquee 26s linear infinite}
+/* Słoneczko Gadu-Gadu w pigułce statusu „teraz / następne” */
+[data-theme=web2007] .live-pill,[data-theme=web2007] .live-pill.idle{background:linear-gradient(180deg,#fffef4,#ffefb3);border:1px solid #d99b00;color:#4d2e00;box-shadow:inset 0 1px 0 #fff}
+[data-theme=web2007] .live-pill .live-dot,[data-theme=web2007] .live-pill.idle .live-dot{width:18px;height:18px;border-radius:0;background:url(/textures/web2007-gg.svg) center/contain no-repeat;animation:none}
+[data-theme=web2007] .head h1,[data-theme=web2007] .gpick-heading,[data-theme=web2007] .gpick-name{font-family:"Trebuchet MS",Tahoma,sans-serif;color:#0b3b82;text-shadow:0 1px 0 #ffffff}
+/* Karty jak kategorie forum phpBB / portalu XP ze szklaną niebieską belką tytułową */
+[data-theme=web2007] .card{border:1px solid #5a87bf;box-shadow:inset 0 0 0 1px #ffffff,var(--card-shadow)}
+[data-theme=web2007] .card.cur{border-color:#1358b3;border-top:1px solid #1358b3}
+[data-theme=web2007] .card[data-week] .card-h{margin:calc(var(--pad) * -1) calc(var(--pad) * -1) 14px;padding:8px 14px;background:var(--aqua-blue);border-bottom:1px solid #0d4b9e;border-radius:5px 5px 0 0;color:#ffffff}
+[data-theme=web2007] .card.other-wk[data-week] .card-h{background:linear-gradient(180deg,#8eb6e3 0%,#6390c4 49%,#4c7ab0 50%,#6d99cc 100%);border-bottom-color:#3f6999}
+[data-theme=web2007] .card[data-week] .card-h h2{color:#ffffff;font-size:14px;text-shadow:0 1px 1px rgba(0,25,64,.7)}
+[data-theme=web2007] .card[data-week] .pill.now{background:var(--aqua-orange);border:1px solid #994900;color:#ffffff;text-shadow:0 1px 1px rgba(80,35,0,.6)}
+[data-theme=web2007] .dh{font-size:12px;color:#0d4694;border-bottom:2px solid #7da2ce}
+[data-theme=web2007] .ev{background-image:linear-gradient(180deg,rgba(255,255,255,.78) 0%,rgba(255,255,255,.15) 49%,rgba(255,255,255,0) 50%);border:1px solid color-mix(in srgb,var(--kb) 65%,#ffffff);border-left:3px solid var(--kb);box-shadow:inset 0 1px 0 #ffffff}
+[data-theme=web2007] .doc a,[data-theme=web2007] .src-link{text-decoration:none;border-bottom:1px dotted #1967c9}
+[data-theme=web2007] .nowline{left:0;right:-5px;border-top:2px solid #eb6b00}
+[data-theme=web2007] .nowguide{display:block;position:absolute;left:0;right:-5px;border-top:1px dotted #eb6b00;opacity:.5;z-index:-1;pointer-events:none}
+[data-theme=web2007] .nowtag{display:block;position:absolute;right:4px;z-index:2;transform:translateY(-50%);padding:0 4px;border-radius:3px;background:var(--aqua-orange);border:1px solid #994900;color:#fff;font:700 10px/14px Tahoma,sans-serif}
+[data-theme=web2007] .times div.under-now{visibility:hidden}
+/* Stopka z mikro-buttonami 88x31 i cyfrowym licznikiem odwiedzin */
+[data-theme=web2007] .w07-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;padding-top:10px;border-top:1px dotted #6b94c6}
+[data-theme=web2007] .b88{display:inline-grid;grid-template-columns:auto 1fr;min-width:88px;height:22px;border:1px solid #222;box-shadow:inset 1px 1px 0 rgba(255,255,255,.45);font:700 9px/20px Tahoma,sans-serif;white-space:nowrap;overflow:hidden;letter-spacing:.02em}
+[data-theme=web2007] .b88 b{padding:0 5px;background:#f4f4f4;color:#111;border-right:1px solid #222}
+[data-theme=web2007] .b88 span{text-align:center;color:#fff;padding:0 6px}
+[data-theme=web2007] .b88-xhtml span{background:#005a9c}
+[data-theme=web2007] .b88-ff span{background:#d9530f}
+[data-theme=web2007] .b88-gg b{background:#ffd400}
+[data-theme=web2007] .b88-gg span{background:#b83300}
+[data-theme=web2007] .b88-amp span{background:#2d5918}
+[data-theme=web2007] .b88-paj span{background:#4c3380}
+[data-theme=web2007] .w07-cnt{display:inline-flex;align-items:center;gap:6px;padding:2px 8px;background:#111811;border:2px inset #7da2ce;color:#8ab893;font:700 10.5px/18px var(--mono)}
+[data-theme=web2007] .w07-cnt b{color:#39ff14;letter-spacing:.1em}
+
+/* ============================================================================
+   MOTYW 7 (INSANE): realistic — Very REALISTIC (Gablota dziekanatu WMiFS)
+   Jedno fizyczne źródło światła z lewej góry: aluminiowa rama gabloty ze śrubami,
+   tablica korkowa z winietą głębi, przypięte pinezkami 3D kartki papieru A4,
+   odklejające się u dołu samoprzylepne karteczki Post-it i czerwona nitka „teraz”.
+   ============================================================================ */
+[data-theme=realistic]{
+  --ground:#a8794d;--surface:#fcfaf2;--raised:#f2eee1;--active:#e7e0ce;
+  --border:#CFC7B4;--rule:#e4decb;--control:#9e947f;
+  --text:#1f2430;--muted:#5b564c;
+  --primary:#2b3548;--primary-ink:#fcfaf2;--primary-hover:#1d2533;
+  --hue:#b91c1c;--hue-tint:#fee2e2;--hue-ink:#991b1b;--hue-on:#ffffff;
+  --now:#dc2626;
+  --kw:#bae6fd;--kw-b:#0284c7;
+  --kc:#fbcfe8;--kc-b:#db2777;
+  --kl:#fef08a;--kl-b:#ca8a04;
+  --ko:#bbf7d0;--ko-b:#16a34a;
+  --k-ink:#172554;
+  --gap-bg:rgba(255,255,255,.35);--gap-border:#948b78;--gap-ink:#575044;
+  --pill-positive-bg:#dcfce7;--pill-positive-ink:#14532d;
+  --pill-negative-bg:#fee2e2;--pill-negative-ink:#991b1b;
+  --pill-warning-bg:#fef3c7;--pill-warning-ink:#78350f;--notice-border:#d97706;
+  --pill-neutral-bg:#ebe5d5;--pill-neutral-ink:#292524;
+  --better-bg:#dcfce7;--better-ink:#14532d;--same-bg:#eee8d8;--same-ink:#292524;
+  --worse1:#fef3c7;--worse2:#fde68a;--worse3:#fcd34d;--worse-ink:#78350f;--warn-line:#d97706;
+  --card-shadow:0 1px 1px rgba(32,18,6,.24),5px 11px 22px rgba(32,18,6,.36),inset 0 1px 0 #ffffff;
+  --overlay-shadow:8px 18px 38px rgba(24,12,4,.48);
+  --tab-rail:#e8e2d3;--tab-rail-border:#bfb6a2;--tab-active-bg:#ffffff;--tab-active-border:#8c826d;--tab-active-ink:#1f2430;--tab-active-shadow:1px 2px 4px rgba(0,0,0,.18);
+  --radius-card:2px;--radius-control:3px;
+  --font:"Nunito","Public Sans","Segoe UI",sans-serif;
+  --bg-tex:url(/textures/realistic-cork.svg);--bg-tex-size:120px 120px;
+  --gap-tex:none;--card-accent:none;
+  color-scheme:light;
+}
+[data-theme=realistic] body{box-shadow:inset 0 14px 32px rgba(36,18,4,.42),inset 0 0 80px rgba(36,18,4,.22)}
+/* Szczotkowana aluminiowa listwa gabloty dziekanatu ze śrubami po bokach */
+[data-theme=realistic] .bar{
+  background:
+    radial-gradient(circle at 14px 50%,#7d8590 0 3.5px,#eef2f6 4px 5px,transparent 5.5px),
+    radial-gradient(circle at calc(100% - 14px) 50%,#7d8590 0 3.5px,#eef2f6 4px 5px,transparent 5.5px),
+    repeating-linear-gradient(0deg,rgba(255,255,255,.22) 0 1px,rgba(0,0,0,.025) 1px 2px),
+    linear-gradient(180deg,#eff2f6 0%,#d5dce5 48%,#bcc5d1 100%);
+  border-bottom:2px solid #4a3520;
+  box-shadow:0 5px 14px rgba(28,14,4,.38),inset 0 1px 0 #ffffff;
+  color:#1e2430;
+}
+[data-theme=realistic] .nav a{color:#3c4452;text-shadow:0 1px 0 rgba(255,255,255,.75);font-weight:700}
+[data-theme=realistic] .nav a[aria-current=page]{color:#8f1515}
+[data-theme=realistic] .btn,[data-theme=realistic] .tpick-btn,[data-theme=realistic] .sfx-btn{
+  background:linear-gradient(180deg,#ffffff 0%,#ebe6d8 100%);
+  border:1px solid #8c826e;
+  box-shadow:inset 0 1px 0 #ffffff,1px 2px 3px rgba(32,18,6,.24);
+  font-weight:700;
+}
+[data-theme=realistic] .btn:active:not(:disabled){transform:translate(1px,2px);box-shadow:inset 1px 2px 3px rgba(0,0,0,.2)}
+[data-theme=realistic] .btn.pri{background:linear-gradient(180deg,#c92a2a 0%,#991b1b 100%);border-color:#691010;color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),1px 2px 4px rgba(32,18,6,.35)}
+/* Nagłówek na tablicy korkowej jak wytłoczona etykieta Dymo / kartonowa metka */
+[data-theme=realistic] .head{background:#faf6eb;background-image:url(/textures/realistic-paper.svg);border:1px solid #d4ccb8;padding:12px 18px;box-shadow:3px 6px 14px rgba(32,18,6,.32),inset 0 1px 0 #fff}
+[data-theme=realistic] .legend-row{background:rgba(252,250,242,.92);padding:6px 14px;border-radius:2px;box-shadow:2px 4px 10px rgba(32,18,6,.25)}
+/* Karty tygodni jako fizyczne kartki papieru A4 przypięte czerwoną pinezką 3D */
+[data-theme=realistic] .card{position:relative;background-color:#fcfaf2;background-image:url(/textures/realistic-paper.svg);background-size:96px 96px;border:1px solid #dcd4c0;padding-top:26px}
+[data-theme=realistic] .card.cur{border-top:1px solid #dcd4c0}
+[data-theme=realistic] .card[data-week]::before{content:"";position:absolute;left:50%;top:-9px;transform:translateX(-50%);width:28px;height:28px;background:url(/textures/realistic-pin.svg) center/contain no-repeat;z-index:8;pointer-events:none}
+[data-theme=realistic] .card-h{border-bottom:1.5px solid #334155;padding-bottom:8px}
+[data-theme=realistic] .dh{color:#1e293b;border-bottom:1.5px solid #64748b}
+[data-theme=realistic] .times{border-right:1px solid #cbd5e1;padding-right:4px;margin-right:2px}
+/* Kafelki zajęć jako fizyczne samoprzylepne karteczki Post-it (klej u góry, dół lekko uniesiony) */
+[data-theme=realistic] .ev,[data-theme=realistic] .agenda .row{
+  border:0;
+  border-top:1px solid rgba(255,255,255,.65);
+  border-radius:1px;
+  background-image:linear-gradient(180deg,rgba(0,0,0,.045) 0 7px,rgba(255,255,255,.18) 7px 26%,rgba(0,0,0,.02) 100%);
+  box-shadow:0 1px 1px rgba(25,18,8,.16),3px 5px 9px rgba(25,18,8,.22);
+}
+[data-theme=realistic] .ev{padding:7px 8px 5px}
+[data-theme=realistic] .ev:hover{transform:translate(-1px,-2px) rotate(-.4deg);box-shadow:5px 10px 16px rgba(25,18,8,.3)}
+[data-theme=realistic] .ev .kl{border-color:rgba(23,37,84,.35);background:rgba(255,255,255,.45)}
+/* Okienko jako ołówkowy szkic na papierze pod spodem + pasek taśmy klejącej Scotch */
+[data-theme=realistic] .gap{
+  background:rgba(255,255,255,.45);
+  border:1.5px dashed #8c826e;
+  box-shadow:inset 0 8px 0 rgba(255,252,230,.65);
+}
+/* Linia „teraz” jako czerwona nitka napięta na szpilce i rzucająca cień na Post-ity */
+[data-theme=realistic] .nowline{left:-4px;right:-4px;border-top:2px solid #dc2626;filter:drop-shadow(1px 3px 2px rgba(20,10,0,.38))}
+[data-theme=realistic] .nowline::before{width:8px;height:8px;top:-5px;background:radial-gradient(circle at 35% 35%,#fca5a5,#b91c1c 70%,#450a0a);box-shadow:1px 2px 3px rgba(0,0,0,.4)}
+[data-theme=realistic] .nowguide{display:block;position:absolute;left:0;right:-5px;border-top:1.5px solid rgba(220,38,38,.45);filter:drop-shadow(0 2px 1px rgba(0,0,0,.2));z-index:5;pointer-events:none}
+[data-theme=realistic] .nowtag{display:block;position:absolute;right:4px;z-index:6;transform:translateY(-50%);padding:0 4px;border-radius:2px;background:#b91c1c;color:#fff;box-shadow:1px 2px 3px rgba(0,0,0,.3);font:700 10px/14px var(--mono)}
+[data-theme=realistic] .times div.under-now{visibility:hidden}
+[data-theme=realistic] .real-foot{display:block;margin:4px auto 0;width:fit-content;padding:4px 14px;background:linear-gradient(180deg,#d8be7d,#a88943);border:1px solid #594316;box-shadow:inset 0 1px 0 #f7e6b7,2px 4px 8px rgba(28,14,4,.38);color:#291d06;font:800 10.5px/1.4 var(--mono);letter-spacing:.08em;text-align:center}
+

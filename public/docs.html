@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><title>Dokumentacja – plan PRZ</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/public-sans-latin-wght-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/public-sans-latin-ext-wght-normal.woff2">
+<link rel="stylesheet" href="/css/app.css">
+<script src="/js/theme-init.js"></script>
+<script defer src="/js/theme.js"></script>
+</head><body>
+<header class="bar">
+  <a class="brand" href="/"><svg class="brand-mark" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><rect x="1" y="1" width="16" height="16" rx="2.5" stroke="currentColor" stroke-width="1.4"/><line x1="6.5" y1="1.5" x2="6.5" y2="16.5" stroke="currentColor" stroke-width="1.2" opacity=".45"/><line x1="1.5" y1="6.5" x2="16.5" y2="6.5" stroke="currentColor" stroke-width="1.2" opacity=".45"/><rect x="8.5" y="8.5" width="6" height="6" rx="1" fill="var(--hue)"/></svg>Plan PRZ<span data-semester></span></a>
+  <nav class="nav" aria-label="Strony"><a href="/">Plan zajęć</a><a href="/pielegniarstwo">Pielęgniarstwo UR</a><a href="/raport">Raporty</a><a href="/docs" aria-current="page">Dokumentacja</a></nav>
+  <details class="menu"><summary>Menu</summary><nav class="nav" aria-label="Strony"><a href="/">Plan zajęć</a><a href="/pielegniarstwo">Pielęgniarstwo UR</a><a href="/raport">Raporty</a><a href="/docs" aria-current="page">Dokumentacja</a></nav></details>
+</header>
+<main class="canvas">
+  <div class="docs">
+    <details class="dnav" id="dnav" open>
+      <summary>Menu dokumentacji</summary>
+      <aside class="dside" aria-label="Strony dokumentacji">
+        <input type="search" id="dq" placeholder="Szukaj w dokumentacji" aria-label="Szukaj w dokumentacji">
+        <nav id="dside"></nav>
+      </aside>
+    </details>
+    <div class="dmain">
+      <article class="card doc" id="doc"><p class="empty">Wczytuję dokumentację…</p></article>
+      <nav class="dpager" id="dpager" aria-label="Poprzednia i następna strona"></nav>
+    </div>
+    <nav class="dtoc" id="dtoc" aria-label="Na tej stronie"></nav>
+  </div>
+</main>
+<script type="module" src="/js/docs.js"></script></body></html>

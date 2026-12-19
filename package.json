@@ -1,0 +1,12 @@
+{
+  "name": "prz-plan-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "API i strona planu zajęć PRZ (zima 2026). Bez zależności.",
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "start": "node server.js 8000",
+    "test": "node --test"
+  }
+}
